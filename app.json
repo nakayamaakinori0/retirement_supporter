@@ -15,7 +15,10 @@
     "ios": {
       "supportsTablet": true,
       "buildNumber": "1",
-      "bundleIdentifier": "org.reactjs.native.example.retirementSupporter"
+      "bundleIdentifier": "org.reactjs.native.example.retirementSupporter",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
