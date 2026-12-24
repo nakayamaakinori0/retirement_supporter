@@ -18,19 +18,19 @@
 ### EAS CLI にログインする
 
 ```bash
-npx eas login
+npx eas-cli login
 ```
 
 Expo アカウントのメールアドレスとパスワードを入力します。
 
 ```bash
-npx eas whoami   # ログインできているか確認
+npx eas-cli whoami   # ログインできているか確認
 ```
 
 ### プロジェクトを EAS に紐付ける
 
 ```bash
-npx eas init
+npx eas-cli init
 ```
 
 `app.json` に `extra.eas.projectId` が追記されます。**この変更はコミットしてください**（次回以降の紐付けに必要です）。
@@ -42,7 +42,7 @@ npx eas init
 開発ビルドは、登録済みのデバイスにしかインストールできません。
 
 ```bash
-npx eas device:create
+npx eas-cli device:create
 ```
 
 対話形式で聞かれるので、以下を選びます。
@@ -62,7 +62,7 @@ URL と QR コードが表示されます。**確認したい iPhone の Safari 
 登録できたか確認します。
 
 ```bash
-npx eas device:list
+npx eas-cli device:list
 ```
 
 ---
@@ -70,7 +70,7 @@ npx eas device:list
 ## 2. 開発ビルドを作る
 
 ```bash
-npx eas build --profile development --platform ios
+npx eas-cli build --profile development --platform ios
 ```
 
 初回は Apple アカウントの認証を求められます。
@@ -90,7 +90,7 @@ npx eas build --profile development --platform ios
 ### ビルドが失敗したら
 
 ```bash
-npx eas build:list --platform ios --limit 1     # 直近のビルドとログURLを表示
+npx eas-cli build:list --platform ios --limit 1     # 直近のビルドとログURLを表示
 ```
 
 ログURLをブラウザで開くと、どの段階で落ちたか確認できます。
@@ -187,8 +187,8 @@ iPhone を**機内モードにして**から「生成」をタップします。
 実機確認が通ったあとの流れです。**今はまだ実行しないでください。**
 
 ```bash
-npx eas build --profile production --platform ios   # 本番ビルド
-npx eas submit --platform ios                        # App Store Connect へ提出
+npx eas-cli build --profile production --platform ios   # 本番ビルド
+npx eas-cli submit --platform ios                        # App Store Connect へ提出
 ```
 
 提出前に必要なこと:

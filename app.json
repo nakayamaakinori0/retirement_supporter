@@ -15,14 +15,20 @@
     "ios": {
       "supportsTablet": true,
       "buildNumber": "1",
-      "bundleIdentifier": "org.reactjs.native.example.retirementSupporter"
+      "bundleIdentifier": "org.reactjs.native.example.retirementSupporter",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "com.google.android.gms.permission.AD_ID"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -41,6 +47,13 @@
           "userTrackingPermission": "広告をお客様に合わせて表示するために使用します。許可しなくてもアプリのすべての機能をご利用いただけます。"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "13cf1bae-9489-4664-a91e-72e6f663572d"
+      }
+    },
+    "owner": "akinori"
   }
 }
